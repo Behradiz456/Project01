@@ -3,4 +3,4 @@ print("hi")
 print("iran")
 print("world")
 x = 10 
-print(X ** 2)
+print(x ** 2)
